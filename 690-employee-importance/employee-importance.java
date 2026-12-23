@@ -14,8 +14,8 @@ class Solution {
             map.put(e.id,e);
         }
         Queue<Employee> q=new LinkedList<>();
-        int total=0;
         q.add(map.get(id));
+        int total=0;
         while(!q.isEmpty()){
             Employee curr=q.poll();
             total += curr.importance;
